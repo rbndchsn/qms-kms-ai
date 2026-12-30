@@ -9,7 +9,7 @@ status: Draft
 
 # What this is
 
-A narrated presentation in one web page, about seven minutes long. Five people stand around a report that looks perfect, and nobody can say if it is right.
+A narrated presentation in one web page, about eight minutes long. Five people stand around a report that looks perfect, and nobody can say if it is right.
 
 Open `index.html`. The `audio` folder must stay beside it. The voice is an AI voice. The company, the people and the report are invented.
 
