@@ -1,6 +1,6 @@
 ---
-title: Who Checked This?
-subtitle: Quality management systems and knowledge management systems in the AI era
+title: Pre-AI Systems in the AI Era
+subtitle: Why quality management systems and knowledge management systems need an upgrade
 author: Robin Duchesneau
 date: 2026-12-29
 version: v1
